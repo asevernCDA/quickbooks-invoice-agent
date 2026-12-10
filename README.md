@@ -39,7 +39,7 @@ pip install -r requirements.txt
 pytest
 
 python -m qbo_agent reset
-python -m qbo_agent draft            # replays recorded Claude runs: offline, no API key
+python -m qbo_agent draft            # replays the recorded model turns: offline, no API key
 python -m qbo_agent list
 python -m qbo_agent show 1
 python -m qbo_agent approve 1 --by "Your Name"
@@ -60,13 +60,17 @@ qbo_agent/
   qbo.py        QuickBooks: an offline stand-in and the Intuit v3 API
   tickets.py    reads ticket headers (job, completion date, stated total)
 tickets/        the eight invented job tickets
-recordings/     real model responses from live runs, replayed by default
+recordings/     the model's turns for each ticket, replayed by default (see below)
 tests/          checks on hand written drafts; the loop, approval and posting end to end
 ```
 
 The agent loop is written by hand rather than with a tool runner, so every turn can be logged and the agent never holds a write tool. Amounts are computed in code from quantity and price; the model never supplies a line amount or a total. Requests use Claude's server side refusal fallback, and a refusal is recorded as a draft that needs a person rather than retried.
 
-The tests use a scripted stand in for the model, so they test the harness (tool dispatch, the check feedback loop, approval rules, posting, the read back), not the model's judgment. The model's judgment is in the recordings.
+The tests use a scripted stand in for the model, so they test the harness (tool dispatch, the check feedback loop, approval rules, posting, the read back), not the model's judgment.
+
+## Where the recordings come from
+
+The recordings in `recordings/` were made by Claude Opus 5.5 working inside a Claude Code session: it called the same three tools through this harness, with the same system prompt, and its turns were saved in the API's response format. They are not API runs, so they carry no token counts, and each turn is marked with its source. The same session also wrote the tickets and the invented company, so the recordings show the whole path working end to end; they are not an independent test of how well the model drafts. For that, run `draft --live` on tickets you did not write yourself; it records real API responses in the same place.
 
 ## Connecting a real QuickBooks sandbox
 

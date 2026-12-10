@@ -1,0 +1,91 @@
+[
+ {
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-opus-5-5 (Claude Code session)",
+  "stop_reason": "tool_use",
+  "content": [
+   {
+    "type": "text",
+    "text": "Looking up the customer and the price list."
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_cc_0001",
+    "name": "search_customers",
+    "input": {
+     "query": "Maria Delgado 1418 Birchwood Dr Ankeny"
+    }
+   },
+   {
+    "type": "tool_use",
+    "id": "toolu_cc_0002",
+    "name": "list_items",
+    "input": {}
+   }
+  ],
+  "usage": {
+   "input_tokens": null,
+   "output_tokens": null
+  },
+  "_source": "Claude Opus 5.5 in a Claude Code session, acting as the model through the same tools and system prompt; not an API run. The same session wrote the tickets and the invented company."
+ },
+ {
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-opus-5-5 (Claude Code session)",
+  "stop_reason": "tool_use",
+  "content": [
+   {
+    "type": "tool_use",
+    "id": "toolu_cc_0003",
+    "name": "submit_invoice_draft",
+    "input": {
+     "customer_id": "1",
+     "txn_date": "2026-03-02",
+     "lines": [
+      {
+       "item_id": "1",
+       "description": "Diagnostic: no heat call",
+       "qty": 1,
+       "unit_price": 89.0,
+       "price_basis": "catalog",
+       "evidence": "Ran diagnostic, found cracked hot surface igniter."
+      },
+      {
+       "item_id": "5",
+       "description": "Replaced hot surface igniter",
+       "qty": 1,
+       "unit_price": 245.0,
+       "price_basis": "catalog",
+       "evidence": "Replaced igniter and cycled the furnace three times"
+      }
+     ],
+     "open_questions": []
+    }
+   }
+  ],
+  "usage": {
+   "input_tokens": null,
+   "output_tokens": null
+  },
+  "_source": "Claude Opus 5.5 in a Claude Code session, acting as the model through the same tools and system prompt; not an API run. The same session wrote the tickets and the invented company."
+ },
+ {
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-opus-5-5 (Claude Code session)",
+  "stop_reason": "end_turn",
+  "content": [
+   {
+    "type": "text",
+    "text": "Diagnostic plus igniter replacement for Maria Delgado at catalog prices, $334.00. All checks pass."
+   }
+  ],
+  "usage": {
+   "input_tokens": null,
+   "output_tokens": null
+  },
+  "_source": "Claude Opus 5.5 in a Claude Code session, acting as the model through the same tools and system prompt; not an API run. The same session wrote the tickets and the invented company."
+ }
+]
