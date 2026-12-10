@@ -1,0 +1,7 @@
+Job: JOB-1004
+Completed: 2026-03-03
+Tech: L. Nguyen
+Customer: Ben Thorsen, 77 Ridge Rd, Johnston
+
+AC tune-up ahead of the season. System was low, added 2 lb R-410A. Cleaned condenser coil, it was packed with cottonwood.
+Ticket total: $394.00

@@ -1,0 +1,6 @@
+Job: JOB-1001
+Completed: 2026-03-02
+Tech: R. Okafor
+Customer: Maria Delgado, 1418 Birchwood Dr, Ankeny
+
+No heat call. Ran diagnostic, found cracked hot surface igniter. Replaced igniter and cycled the furnace three times, lighting normally. Charge the diagnostic and the igniter replacement.

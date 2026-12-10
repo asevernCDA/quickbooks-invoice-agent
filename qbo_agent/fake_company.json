@@ -1,0 +1,35 @@
+{
+  "_note": "An invented home services company in the shape of the QuickBooks Online API. No real people or businesses.",
+  "customers": [
+    {"Id": "1", "DisplayName": "Maria Delgado", "BillAddr": {"Line1": "1418 Birchwood Dr", "City": "Ankeny"}, "Active": true},
+    {"Id": "2", "DisplayName": "Jonathan Alvarez", "BillAddr": {"Line1": "22 Prairie View Court", "City": "Altoona"}, "Active": true},
+    {"Id": "3", "DisplayName": "Jon Alvarez", "BillAddr": {"Line1": "1190 Elm St", "City": "Des Moines"}, "Active": false},
+    {"Id": "4", "DisplayName": "Priya Raman", "BillAddr": {"Line1": "905 Cottonwood Ln", "City": "Urbandale"}, "Active": true},
+    {"Id": "5", "DisplayName": "Ben Thorsen", "BillAddr": {"Line1": "77 Ridge Rd", "City": "Johnston"}, "Active": true},
+    {"Id": "6", "DisplayName": "Daniel Smith", "BillAddr": {"Line1": "310 Maple St", "City": "Waukee"}, "Active": true},
+    {"Id": "7", "DisplayName": "Karen Smith", "BillAddr": {"Line1": "318 Maple St", "City": "Waukee"}, "Active": true},
+    {"Id": "8", "DisplayName": "Grace Liu", "BillAddr": {"Line1": "4120 Oak Hollow Dr", "City": "Clive"}, "Active": true},
+    {"Id": "9", "DisplayName": "Marcus Bell", "BillAddr": {"Line1": "12 Harvest Ln", "City": "Ankeny"}, "Active": true},
+    {"Id": "10", "DisplayName": "Tom Reyes", "BillAddr": {"Line1": "650 Willow Ave", "City": "Grimes"}, "Active": true}
+  ],
+  "items": [
+    {"Id": "1", "Name": "Diagnostic fee", "Description": "Diagnose a system that is not working", "UnitPrice": 89.00, "Type": "Service", "Active": true},
+    {"Id": "2", "Name": "Labor (per hour)", "Description": "Additional labor beyond the flat rate repair", "UnitPrice": 125.00, "Type": "Service", "Active": true},
+    {"Id": "3", "Name": "Capacitor replacement", "Description": "Replace run or start capacitor, part included", "UnitPrice": 185.00, "Type": "Service", "Active": true},
+    {"Id": "4", "Name": "Contactor replacement", "Description": "Replace condenser contactor, part included", "UnitPrice": 210.00, "Type": "Service", "Active": true},
+    {"Id": "5", "Name": "Furnace igniter replacement", "Description": "Replace hot surface igniter, part included", "UnitPrice": 245.00, "Type": "Service", "Active": true},
+    {"Id": "6", "Name": "Furnace tune-up", "Description": "Seasonal furnace inspection and cleaning", "UnitPrice": 129.00, "Type": "Service", "Active": true},
+    {"Id": "7", "Name": "AC tune-up", "Description": "Seasonal air conditioner inspection and cleaning", "UnitPrice": 129.00, "Type": "Service", "Active": true},
+    {"Id": "8", "Name": "Condenser coil cleaning", "Description": "Chemical cleaning of the outdoor coil", "UnitPrice": 95.00, "Type": "Service", "Active": true},
+    {"Id": "9", "Name": "Refrigerant R-410A (per lb)", "Description": "Refrigerant added, per pound", "UnitPrice": 85.00, "Type": "Service", "Active": true},
+    {"Id": "10", "Name": "Smart thermostat install", "Description": "Install customer approved smart thermostat, unit included", "UnitPrice": 249.00, "Type": "Service", "Active": true},
+    {"Id": "11", "Name": "Equipment install (quoted)", "Description": "Equipment installation at the signed quote price", "UnitPrice": 0.00, "Type": "Service", "Active": true},
+    {"Id": "12", "Name": "Misc parts", "Description": "Parts not covered by a flat rate repair, at the ticket price", "UnitPrice": 0.00, "Type": "Service", "Active": true}
+  ],
+  "invoices": [
+    {"Id": "101", "DocNumber": "JOB-1006", "TxnDate": "2026-03-03", "CustomerRef": {"value": "8"},
+     "Line": [{"DetailType": "SalesItemLineDetail", "Amount": 249.00, "Description": "Smart thermostat install",
+               "SalesItemLineDetail": {"ItemRef": {"value": "10"}, "Qty": 1, "UnitPrice": 249.00}}],
+     "TotalAmt": 249.00, "PrivateNote": "Entered by the office"}
+  ]
+}

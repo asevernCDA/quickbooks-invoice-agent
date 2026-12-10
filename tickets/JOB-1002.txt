@@ -1,0 +1,6 @@
+Job: JOB-1002
+Completed: 2026-03-02
+Tech: S. Brandt
+Customer: Jon Alvarez, 22 Prairie View Ct, Altoona
+
+Furnace tune-up. Cleaned burners, checked flame sensor and heat exchanger, all good. Customer had their own filter so no filter charge.

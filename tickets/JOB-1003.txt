@@ -1,0 +1,6 @@
+Job: JOB-1003
+Completed: 2026-03-03
+Tech: R. Okafor
+Customer: Priya Raman, 905 Cottonwood Ln, Urbandale
+
+Furnace tune-up. Customer is on the service plan, quoted $99 for the tune-up per plan pricing. Flame sensor cleaned, everything else in spec.

@@ -1,0 +1,7 @@
+Job: JOB-1008
+Completed: 2026-03-05
+Tech: R. Okafor
+Customer: Tom Reyes, 650 Willow Ave, Grimes
+
+AC not running. Contactor was pitted and stuck, replaced it. Spent an extra hour tracing a wiring fault at the disconnect.
+Ticket total: $360.00
